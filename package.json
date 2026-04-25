@@ -1,0 +1,36 @@
+{
+  "name": "@y87cgp/merge-array-items",
+  "version": "0.1.0",
+  "description": "A library for merging objects from two arrays",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "merge",
+    "array",
+    "items"
+  ],
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "deep-equality-data-structures": "^2.0.0"
+  }
+}
